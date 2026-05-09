@@ -1,0 +1,20 @@
+.backhome{
+    /* background-color: rgb(246, 115, 21); */
+    background: linear-gradient(60deg, rgba(37, 71, 237, 0.3), rgba(75, 229, 240, 0.7)) , url(../img/arrow.jpeg.png);
+    color: #fff;
+    padding: 13px 7px;
+    margin-top: 30px;
+    font-size: 16px;
+    text-align: center;
+    text-transform: capitalize;
+    cursor: pointer;
+    border: 2px solid #fff;
+    transition: .3s all ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 2;
+}
+.backhome:hover{
+    background-color: azure;
+    color: #bc4444;
+}

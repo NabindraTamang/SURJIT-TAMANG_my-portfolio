@@ -1,0 +1,89 @@
+.login-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.container{
+    background: #fff;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+    width: 320px;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.login-container .logo i  {
+    font-size: 50px;
+    margin: 30px;
+    padding: 10px;
+    background-color: #bbecf5;
+    border-radius: 50%;
+}
+
+.tab-button{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.tab-button button{
+    flex: 1;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #ccc;
+    border: none;
+    outline: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tab-button button:hover{
+    background-color: tomato;
+    color: #fff;
+}
+
+form{
+    display: none;
+    flex-direction: column;
+}
+
+form.active{
+    display: flex;
+}
+
+input{
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+button.submit-btn{
+    background: tomato;
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+button .submit-btn:hover{
+    background: #e85b5b;
+}
+.flex-FR{
+    font-size: 10px;
+    display: flex;
+    justify-content:space-between;
+    margin: 10px;
+}
+.flex-FR button{
+    gap: 20px;
+    text-transform: capitalize;
+}

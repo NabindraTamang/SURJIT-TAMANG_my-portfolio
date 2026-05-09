@@ -1,0 +1,152 @@
+@media (max-width:768px) {
+  
+    #menu-btn{
+        cursor: pointer;
+        transition: .3s all ease-in;
+        background-color: #fff;
+        color: red;
+        display:flex;
+    }
+        
+        header .flex .sum ul  a.search, 
+        .flex .sum ul a.user{
+                display: none;
+    }
+
+header  .flex .navbar ul li{
+    display: inline-block;
+    list-style: none;
+    padding: 0 7px;
+}
+
+header  .flex .navbar.open{
+    transform: translateY(0);
+}
+
+header   .flex .navbar ul li:last-child{
+    padding-right: 0;
+}
+header  .flex .navbar ul li a{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-size: 12px;
+    color:#fff;
+    font-weight: 600;
+    position: relative;
+}
+
+
+header .flex .navbar ul li a::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: aqua;
+    display: block;
+    transition: width .5s ;
+    position: absolute;
+    right: 0;
+    bottom: -6px;
+}
+
+header  .flex .navbar ul li a:hover::after{
+   width: 100%;
+   transition: width .5s ;
+   right:auto;
+}
+header  .flex .sum ul a {
+   background-color: #fff;
+   color: #333;
+   font-size: 12px;
+   font-weight: 500;
+   border-radius: 50%;
+   padding: 3px;
+   transition: .3s all ease;
+ }
+ header  .flex .sum ul a:hover {
+    background-color: #f04343;
+    color: #fff;
+  }
+
+    
+header .navbar{
+        list-style: none;
+        position: absolute;
+        padding: 6rem;
+        width: 100%;
+        margin: auto;
+        justify-content: space-between;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        background-color:var(--secondary-color);
+        transform: translateY(-100%);
+        transition: 0.5s;
+        z-index: -1;
+     }
+     .nav_links.open{
+        transform: translateY(0);
+     }
+     /* start main about  */
+     main section.about {
+        padding-top: 20px;
+        align-items: center;
+        text-align: center;
+    }
+    main .about .flex{
+      display: inline-block;
+      }
+
+      .experience .e-box div.flex {
+        font-size: 14px;
+        display: inline-block;
+        gap: 20px;
+        color: #fff;
+        text-align: center;
+        align-items: center; 
+       }
+       /* project content  */
+       .project .project-box{
+       display: inline-block;
+       gap: 30px;
+      }
+
+      /* Contact case  */
+
+      .contact-left-title h2{
+       
+        margin-left: 140px;
+    }
+    
+    .contact-left-title hr{
+       
+        margin-left: 140px;
+       
+    }
+      .contact-input{
+        width: 65%;
+    }
+
+       /* contact links items / */
+            /* display-flex */
+            .display-flex{
+                text-transform: capitalize;
+                display: inline;
+                justify-content: space-between;
+                gap: 30px;
+                padding-top: 20px;
+                font-style: oblique;
+                color: rgb(101, 100, 99);
+             }
+
+             .display-flex div.flexs #icons {
+                color: red;
+                
+             }
+
+             /* Project case  */
+             .project .p-box1{
+                height: 350px;
+                width: 300px;
+             }
+    } 
